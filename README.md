@@ -8,7 +8,8 @@ Otwórz `index.html` w przeglądarce. Nie trzeba niczego instalować ani zakład
 
 ## Co jest w środku
 
-- **Losowanie:** jedna osoba albo para, obecność, osoby wyłączone z losowania, trzy animacje (1–3 s) lub bez animacji.
+- **Losowanie:** jedna osoba albo para, obecność, osoby wyłączone z losowania, trzy animacje lub bez animacji.
+- **Prędkość:** wolno, średnio albo szybko. Przełącznik jest obok przycisku losowania i na rzutniku, działają też klawisze minus i plus.
 - **Dziennik aktywności:** po odpowiedzi jeden klawisz: 1 – dobra, 2 – częściowa, 3 – do poprawy, P – pas, S – pomiń. Spacja losuje dalej.
 - **Pasy:** limit na tydzień. Pas nie zabiera kolejki.
 - **Rzutnik:** duże imię i kapibara z dymkiem, bez ocen, historii i szans. Może być w osobnym oknie.

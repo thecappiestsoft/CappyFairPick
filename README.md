@@ -1,6 +1,6 @@
-# KapiFairPick – sprawiedliwe losowanie do odpowiedzi
+# CappyFairPick – sprawiedliwe losowanie do odpowiedzi
 
-**Aplikacja: https://app.cappysoft.pl/KapiFairPick/**
+**Aplikacja: https://app.cappysoft.pl/CappyFairPick/**
 
 Narzędzie dla nauczyciela. Kapibara kręci kołem, wyciąga los z koszyka albo wskazuje imię łapką. Kto dłużej nie odpowiadał, ma większą szansę, więc każdy dostaje głos podobną liczbę razy.
 

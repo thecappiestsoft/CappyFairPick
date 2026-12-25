@@ -1,4 +1,4 @@
-/* KapiFairPick – wagi, losowanie, lekcje, raport. Bez ekranu, działa też w Node. */
+/* CappyFairPick – wagi, losowanie, lekcje, raport. Bez ekranu, działa też w Node. */
 (function (g) {
   'use strict';
   const F = g.FP = {}, kl = (x, a, b) => Math.min(b, Math.max(a, x));

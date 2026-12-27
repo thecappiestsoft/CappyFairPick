@@ -22,10 +22,10 @@ Błędy WCAG w axe przed i po poprawkach: 28 → 0. Liczone łącznie na wszystk
 - [x] Powiększenie 400% (320 px) bez przewijania strony w poziomie (1.4.10)
 - [x] Zwiększone odstępy tekstu nie psują układu (1.4.12)
 - [x] Cele kliknięcia co najmniej 24 px (2.5.8)
+- [x] Wynik losowania jest ogłaszany także w osobnym oknie rzutnika (4.1.3)
 
 ## Do zrobienia
 
-- [ ] Rzutnik w osobnym oknie: ogłaszanie wyniku w tym oknie nie było sprawdzane z czytnikiem ekranu (4.1.3).
 - [ ] Test z NVDA i test ręczny klawiaturą.
 
 ## Znane ograniczenia
